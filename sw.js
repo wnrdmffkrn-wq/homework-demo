@@ -1,5 +1,5 @@
 /* 민준이 숙제 퀘스트 — 오프라인에서도 열리는 PWA 서비스 워커 */
-const CACHE_NAME = 'homework-minkwoon-homework-v1';
+const CACHE_NAME = 'homework-minkwoon-homework-v2';
 const APP_SHELL = [
   './',
   './index.html',
